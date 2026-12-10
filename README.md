@@ -9,7 +9,6 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL_8-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 > 🔒 **Código privado**: o sistema guarda dados biométricos e foi feito para um projeto social. Este repositório apresenta o projeto: problema, solução, arquitetura e telas. Posso demonstrar o código em entrevista.
 
@@ -78,8 +77,7 @@ graph TD
 ## 🧪 Qualidade e DevOps
 
 - **Pytest:** testes das páginas, da comunicação com o banco (mock) e da integração com o PHP.
-- **Flake8:** lint no pipeline.
-- **GitHub Actions:** a cada push, instala as dependências de sistema do dlib, roda o lint e os testes.
+- **Flake8:** lint do código Python.
 - **Docker Compose:** sobe a API e o MySQL com um comando, já criando o banco.
 - **Gunicorn** em produção, logs configuráveis e credenciais só em variáveis de ambiente.
 
@@ -92,7 +90,7 @@ graph TD
 | Back-end | Python 3.10 · Flask · Gunicorn |
 | Visão computacional | face_recognition · dlib · OpenCV · face-api.js |
 | Banco | MySQL 8 |
-| Testes e CI | Pytest · Flake8 · GitHub Actions |
+| Testes | Pytest · Flake8 |
 | Infra | Docker · Docker Compose |
 
 ---
